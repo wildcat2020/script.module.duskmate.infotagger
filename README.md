@@ -1,4 +1,8 @@
-# script.module.infotagger
+# Duskmate InfoTagger
+
+Duskmate-maintained fork of
+[jurialmunkey/script.module.infotagger](https://github.com/jurialmunkey/script.module.infotagger).
+The fork retains the upstream `infotagger` Python namespace for source compatibility.
 The InfoTagger module is a wrapper for new Nexus InfoTagVideo ListItem methods to maintain backwards compatibility with old ListItem.setInfo() style methods
 
 
@@ -7,7 +11,7 @@ Usage
 Import as a dependency in `addon.xml`
 ```xml
 <requires>
-    <import addon="script.module.infotagger" version="0.0.3" />
+    <import addon="script.module.duskmate.infotagger" version="0.1.0.1" />
 </requires>
  ```
  
