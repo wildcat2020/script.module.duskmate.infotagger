@@ -11,7 +11,7 @@ Usage
 Import as a dependency in `addon.xml`
 ```xml
 <requires>
-    <import addon="script.module.duskmate.infotagger" version="0.1.0.1" />
+    <import addon="script.module.duskmate.infotagger" version="0.1.0.2" />
 </requires>
  ```
  
