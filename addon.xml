@@ -11,9 +11,10 @@
     <license>GPL-3.0-or-later</license>
     <website>https://github.com/wildcat2020/script.module.duskmate.infotagger</website>
     <source>https://github.com/wildcat2020/script.module.duskmate.infotagger</source>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
   </extension>
 
 </addon>
